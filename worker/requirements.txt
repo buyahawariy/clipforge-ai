@@ -1,0 +1,17 @@
+# CLIPFORGE AI — Standalone Python Worker
+# Runs FFmpeg + faster-whisper strictly outside Vercel/Cloudflare serverless functions.
+
+supabase>=2.10.0
+python-dotenv>=1.0.1
+httpx>=0.27.2
+pydantic>=2.9.2
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Speech-to-text (word-level timestamps)
+faster-whisper>=1.0.3
+
+# Optional face-tracked 9:16 reframing (gracefully falls back to center crop if absent)
+# Uncomment on worker machines with OpenCV/MediaPipe wheels:
+# opencv-python-headless>=4.10.0.84
+# mediapipe>=0.10.14

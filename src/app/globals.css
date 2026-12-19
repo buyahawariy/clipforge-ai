@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 22% 7%;
+    --foreground: 210 25% 96%;
+    --card: 224 20% 10%;
+    --card-foreground: 210 25% 96%;
+    --primary: 262 83% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 223 16% 16%;
+    --secondary-foreground: 210 25% 92%;
+    --muted: 223 16% 15%;
+    --muted-foreground: 215 16% 62%;
+    --accent: 262 45% 22%;
+    --accent-foreground: 262 90% 88%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 223 16% 19%;
+    --input: 223 16% 19%;
+    --ring: 262 83% 65%;
+    --radius: 0.65rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-foreground;
+  }
+}
+
+.studio-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(224 22% 7%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(223 16% 24%);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(223 16% 32%);
+}
