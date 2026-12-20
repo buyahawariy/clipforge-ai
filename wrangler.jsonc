@@ -8,6 +8,12 @@
     "binding": "ASSETS",
     "directory": ".open-next/assets"
   },
+  "vars": {
+    "NEXT_PUBLIC_APP_URL": "https://clipforge-ai.aditya-rizal-752.workers.dev",
+    "NEXT_PUBLIC_SUPABASE_URL": "https://btxjcjklcntwlmtaqcxa.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_IlXK0_l9bs1QrPRNXnfK5Q_jhyGCTOk",
+    "NEXT_PUBLIC_ALLOW_DEMO_PREVIEW": "true"
+  },
   "observability": {
     "enabled": true
   }
